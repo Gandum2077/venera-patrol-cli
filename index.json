@@ -1,9 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:01:03.820Z",
-  "latestRunId": "23a6ad25-6823-457d-b067-f7501784a0bd",
+  "updatedAt": "2026-12-11T18:25:57.724Z",
+  "latestRunId": "2b865e79-113f-4655-8d2a-c9f9e2f50a46",
   "retentionLimit": 90,
   "runs": [
+    {
+      "runId": "2b865e79-113f-4655-8d2a-c9f9e2f50a46",
+      "startedAt": "2026-12-11T18:23:52.032Z",
+      "finishedAt": "2026-12-11T18:25:41.209Z",
+      "durationMs": 109177,
+      "summary": {
+        "total": 29,
+        "passed": 2,
+        "failed": 14,
+        "partial": 10,
+        "skipped": 3,
+        "listed": 0
+      },
+      "metadata": {
+        "trigger": "schedule",
+        "source": null,
+        "sourceCommit": "221621f0b91419e97f091f0d98b459f4bef56200",
+        "cliCommit": "dd6ded39844e56902d3880b1fc1c201a6d1d1fda",
+        "actionsUrl": "https://github.com/Gandum2077/venera-patrol-cli/actions/runs/48846776005"
+      }
+    },
     {
       "runId": "23a6ad25-6823-457d-b067-f7501784a0bd",
       "startedAt": "2026-12-10T16:59:01.992Z",
