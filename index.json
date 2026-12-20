@@ -1,9 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T08:11:12.501Z",
-  "latestRunId": "214963c3-24c0-46ef-9b6a-d724238d3202",
+  "updatedAt": "2026-12-20T08:28:53.145Z",
+  "latestRunId": "1ee1139e-2957-4559-b813-dc023aeab6b3",
   "retentionLimit": 90,
   "runs": [
+    {
+      "runId": "1ee1139e-2957-4559-b813-dc023aeab6b3",
+      "startedAt": "2026-12-20T08:26:26.677Z",
+      "finishedAt": "2026-12-20T08:28:20.838Z",
+      "durationMs": 114161,
+      "summary": {
+        "total": 29,
+        "passed": 2,
+        "failed": 15,
+        "partial": 9,
+        "skipped": 3,
+        "listed": 0
+      },
+      "metadata": {
+        "trigger": "schedule",
+        "source": null,
+        "sourceCommit": "221621f0b91419e97f091f0d98b459f4bef56200",
+        "cliCommit": "dd6ded39844e56902d3880b1fc1c201a6d1d1fda",
+        "actionsUrl": "https://github.com/Gandum2077/venera-patrol-cli/actions/runs/50601744387"
+      }
+    },
     {
       "runId": "214963c3-24c0-46ef-9b6a-d724238d3202",
       "startedAt": "2026-12-19T08:08:35.325Z",
@@ -1871,31 +1892,6 @@
         "sourceCommit": "6d06d1d8e9cefc4df47c487093a6b0a2a6793597",
         "cliCommit": "88640ee09e261d906c7bbf342d591a1ce80c0639",
         "actionsUrl": "https://github.com/Gandum2077/venera-patrol-cli/actions/runs/35575791424"
-      }
-    },
-    {
-      "runId": "adc2d44e-e613-40d5-8caa-9b26156e221d",
-      "startedAt": "2026-09-20T07:48:29.866Z",
-      "finishedAt": "2026-09-20T07:48:29.867Z",
-      "durationMs": 1,
-      "summary": {
-        "total": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0,
-        "skipped": 0,
-        "listed": 0
-      },
-      "error": {
-        "category": "run_error",
-        "message": "巡检配置加载或运行失败；请检查工作流配置和授权信息。"
-      },
-      "metadata": {
-        "trigger": "schedule",
-        "source": null,
-        "sourceCommit": "d8a71168a83a6797482a5be9c000989dabf21c08",
-        "cliCommit": "89d68e198827132d790b5117a06555530059defd",
-        "actionsUrl": "https://github.com/Gandum2077/venera-patrol-cli/actions/runs/35497853369"
       }
     }
   ]
